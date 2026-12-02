@@ -1,5 +1,5 @@
 COPYTRADER STATUS
-generated: 2026-12-02T17:28:55.893Z
+generated: 2026-12-02T17:39:15.906Z
 
 ===== SERVICE =====
 state:        active
@@ -380,27 +380,7 @@ By rule
 Returns are from the signal price, before our lag and fees. Try /filters 6 for the 6-hour view.
 
 ===== WATCHLIST =====
-…BxGtD",
-     "ts": 1796117487000,
-     "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-     "symbol": "CBUCKS",
-     "passes": true,
-     "reason": null,
-     "entryUsd": 0.006370073221673544,
-     "ret6h": 1.1171986529310778
-    },
-    {
-     "sig": "3S5hUgynHof3kW49rKPjy72yTVE3SwSmNpEv4GjkmwLTuUVrrMVo6wWZBBwJnMJi2eJfaL491LXFCwtpAxHMMFin",
-     "ts": 1796117555000,
-     "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-     "symbol": "CBUCKS",
-     "passes": true,
-     "reason": null,
-     "entryUsd": 0.006415252333272217,
-     "ret6h": -1.6710371169810163
-    },
-    {
-     "sig": "2vLY8f9RqhKbx9XdGN6YpbrBV1a8ZkH8hZ5sBi8iTxz2tDGWQwJHckJceqjhZFM4ZqwyDnkxb6E86RHMCcKskb57",
+…Kbx9XdGN6YpbrBV1a8ZkH8hZ5sBi8iTxz2tDGWQwJHckJceqjhZFM4ZqwyDnkxb6E86RHMCcKskb57",
      "ts": 1796149134000,
      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
      "symbol": "CBUCKS",
@@ -483,10 +463,28 @@ Returns are from the signal price, before our lag and fees. Try /filters 6 for t
      "passes": false,
      "reason": "liquidity $29754 < min $30000",
      "entryUsd": 0.00044168662563300173
+    },
+    {
+     "sig": "2Tist8gEbQ6vCJx14XaW7A9MTdFVFPnheoPbjdYc7bNT5KnoxRV91cLE2YUXbQMba2sodCMTgHbtBWGSxL1dwNhD",
+     "ts": 1796231836000,
+     "mint": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+     "symbol": "LEAN",
+     "passes": true,
+     "reason": null,
+     "entryUsd": 0.0009486576429596868
+    },
+    {
+     "sig": "5zmdjh2vf4PsDFCmJyjZMB5mS1Us6Yegp2T7zrQ87L1hYfL8mEVYJCXWEGBsZsm8gv88AH1RXnGSCArmLwuUTpmu",
+     "ts": 1796231860000,
+     "mint": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+     "symbol": "LEAN",
+     "passes": true,
+     "reason": null,
+     "entryUsd": 0.0009486576429596868
     }
    ],
    "note": "passed vetting 2026-12-02",
-   "lastSig": "3MvZA5CjBuWzE4nLorppysL1fPCxVZG7yMuW9WLn19b2jH8sbonUfKkyfskJt7YzbexbZ9izfs19pEQFsgbipFPs"
+   "lastSig": "5zmdjh2vf4PsDFCmJyjZMB5mS1Us6Yegp2T7zrQ87L1hYfL8mEVYJCXWEGBsZsm8gv88AH1RXnGSCArmLwuUTpmu"
   },
   "HRPtFCKFgbYz5cNnfAif7vRmZHdm6oYLTykMHV23gkYX": {
    "addedAt": 1796212120368,
@@ -495,7 +493,7 @@ Returns are from the signal price, before our lag and fees. Try /filters 6 for t
    "lastSig": "44HfbS3ABp6wK8zZLrvr2cfJQfcXndw4tYQ9cZz1VG7xRZLANYPbPTNVXvw6UM1BNA2z6XVFWKpCvV5kgo8WsL2Y"
   }
  },
- "lastPollAt": 1796231798730
+ "lastPollAt": 1796232699020
 }
 
 ===== COPY LAG (last 24h) =====
@@ -507,10 +505,9 @@ our entry vs theirs:     median -   worst -
 last 5:
 
 ===== DISCOVERY STATE =====
-…every buy they make (mostly: liquidity N < min N ×10, deployer has minted N times (max N) ×2, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":63,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":26.655277777777776},"FZtETZb68eBxJMyAPfZtdWBfvbk5sDoTo4hWTqH37Y1G":{"ts":1796226463809,"passed":false,"reasons":["only 17% of their recent tokens (3/18) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×11, deployer has minted N times (max N) ×2, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":69,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":28.333472222222223},"HgdaUJvZ9uWu8qtJgrNQj7cXMzvfC59RDDJYt96da4az":{"ts":1796226473393,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":66,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":27.738912037037036},"5KHuYCmYeoUrP7pw9aNJTJenJA1o7rwgNT2rgrsHJmCm":{"ts":1796226482436,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":64,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":27.87587962962963},"8C8YnpzNMNEgCjEbCtkJ91AqcgDqCqxddT3npfwrmbb4":{"ts":1796226492523,"passed":false,"reasons":["only 20% of their recent tokens (4/20) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×13, deployer has minted N times (max N) ×2, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":63,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":28.15246527777778},"Gax9fn99Y9Q14SQDCZQbcpWAeFUj1YSKxLTdMcFXKcWc":{"ts":1796226502543,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":56,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":28.007905092592594},"BU7NqiE5s4YCgg93Q1fWVX44NLzuME2q8siEm89esWTg":{"ts":1796226512857,"passed":false,"reasons":["only 20% of their recent tokens (3/15) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×8, deployer has minted N times (max N) ×3, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":59,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":27.970891203703705},"6winWNqGtSaRPBe2qJgtd3qxb8wujuJgt9jMPCj1itcU":{"ts":1796226514673,"passed":false,"reasons":["only 5 completed round trips — too few to judge (want 10+)","negative realized PnL (-0.01 SOL) over the sampled window"],"wins":1,"swaps":16,"winRate":40,"totalPnlSol":-0.014816479875131905,"medianHoldMin":5876.416666666667,"windowDays":24.51587962962963},"CfLcVbqiTb4qg3ZFieZtmQnRhjScoRcz9F8YaEYr4JSh":{"ts":1796226516869,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":7,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":1.0967939814814816}},"scanCount":456,"lastScanAt":1796226458140,"budget":{"day":"2026-12-02","birdeyeCu":30,"heliusCredits":33202},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":597,"passed":27,"screened":226},"crawl":{"nominated":4387,"vetted":3004,"passed":141,"screened":270},"winners":{"nominated":4375,"vetted":525,"passed":27,"screened":150}},"stableSwept":true}
+…every buy they make (mostly: liquidity N < min N ×10, deployer has minted N times (max N) ×2, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":63,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":26.655277777777776},"FZtETZb68eBxJMyAPfZtdWBfvbk5sDoTo4hWTqH37Y1G":{"ts":1796226463809,"passed":false,"reasons":["only 17% of their recent tokens (3/18) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×11, deployer has minted N times (max N) ×2, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":69,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":28.333472222222223},"HgdaUJvZ9uWu8qtJgrNQj7cXMzvfC59RDDJYt96da4az":{"ts":1796226473393,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":66,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":27.738912037037036},"5KHuYCmYeoUrP7pw9aNJTJenJA1o7rwgNT2rgrsHJmCm":{"ts":1796226482436,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":64,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":27.87587962962963},"8C8YnpzNMNEgCjEbCtkJ91AqcgDqCqxddT3npfwrmbb4":{"ts":1796226492523,"passed":false,"reasons":["only 20% of their recent tokens (4/20) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×13, deployer has minted N times (max N) ×2, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":63,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":28.15246527777778},"Gax9fn99Y9Q14SQDCZQbcpWAeFUj1YSKxLTdMcFXKcWc":{"ts":1796226502543,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":56,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":28.007905092592594},"BU7NqiE5s4YCgg93Q1fWVX44NLzuME2q8siEm89esWTg":{"ts":1796226512857,"passed":false,"reasons":["only 20% of their recent tokens (3/15) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×8, deployer has minted N times (max N) ×3, mint authority still enabled (dev can print more tokens) ×1)","only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":59,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":27.970891203703705},"6winWNqGtSaRPBe2qJgtd3qxb8wujuJgt9jMPCj1itcU":{"ts":1796226514673,"passed":false,"reasons":["only 5 completed round trips — too few to judge (want 10+)","negative realized PnL (-0.01 SOL) over the sampled window"],"wins":1,"swaps":16,"winRate":40,"totalPnlSol":-0.014816479875131905,"medianHoldMin":5876.416666666667,"windowDays":24.51587962962963},"CfLcVbqiTb4qg3ZFieZtmQnRhjScoRcz9F8YaEYr4JSh":{"ts":1796226516869,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":7,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":1.0967939814814816}},"scanCount":456,"lastScanAt":1796226458140,"budget":{"day":"2026-12-02","birdeyeCu":30,"heliusCredits":33224},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":597,"passed":27,"screened":226},"crawl":{"nominated":4387,"vetted":3004,"passed":141,"screened":270},"winners":{"nominated":4375,"vetted":525,"passed":27,"screened":150}},"stableSwept":true}
 
 ===== LOG (last 200 lines) =====
-2026-12-01T07:47:50+00:00 Copytrader copytrader[727776]: [2026-12-01T07:47:50.434Z] [INFO] Crawl: CBUCKS - 1 patient buyer(s) (3 page(s)).
 2026-12-01T07:48:22+00:00 Copytrader copytrader[727776]: [2026-12-01T07:48:22.568Z] [INFO] Wallet hunt: screened out 1 hyperactive wallet(s) cheaply, vetted 10 (2 ruled out on one page, 8 full), 1 passed - 3011 Helius credits this scan.
 2026-12-01T07:48:22+00:00 Copytrader copytrader[727776]: [2026-12-01T07:48:22.569Z] [INFO] Source scoreboard - birdeye: 27/587 passed (220 screened out, 6264 nominated) | crawl: 138/2889 passed (266 screened out, 4304 nominated) | winners: 27/518 passed (145 screened out, 4363 nominated)
 2026-12-01T08:29:10+00:00 Copytrader copytrader[727776]: [2026-12-01T08:29:10.988Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
@@ -710,3 +707,4 @@ last 5:
 2026-12-02T16:28:33+00:00 Copytrader copytrader[727776]: [2026-12-02T16:28:33.650Z] [INFO] Helius WebSocket connected. Subscribing to target wallets...
 2026-12-02T16:28:33+00:00 Copytrader copytrader[727776]: [2026-12-02T16:28:33.730Z] [INFO] All 2 wallet subscription(s) confirmed by Helius.
 2026-12-02T16:29:11+00:00 Copytrader copytrader[727776]: [2026-12-02T16:29:11.049Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
+2026-12-02T17:29:11+00:00 Copytrader copytrader[727776]: [2026-12-02T17:29:11.018Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
