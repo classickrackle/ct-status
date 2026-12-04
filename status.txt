@@ -1,5 +1,5 @@
 COPYTRADER STATUS
-generated: 2026-12-04T21:29:45.910Z
+generated: 2026-12-04T21:40:03.617Z
 
 ===== SERVICE =====
 state:        active
@@ -380,16 +380,7 @@ By rule
 Returns are from the signal price, before our lag and fees. Try /filters 6 for the 6-hour view.
 
 ===== WATCHLIST =====
-…Usd": 0.00044749857794035037
-    },
-    {
-     "sig": "2pYebB3vh6gwJt5i9ohYoyAYjPCc3MPnX9sAL2eWGR44hYNVUD7QJe8MeHxWCpzwpxdcuGTUb94UtyaJny9tBzu4",
-     "ts": 1796405776000,
-     "mint": "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend",
-     "symbol": "LENDR",
-     "passes": false,
-     "reason": "liquidity $26299 < min $30000",
-     "entryUsd": 0.00044185463352841656
+…Usd": 0.00044185463352841656
     },
     {
      "sig": "5kf98MMwqJJc7YPbXkRR3ReG4ZxxAxTudCGvuSaHJbZgXjNpLZeFSGKvALWL757xUgWUpMS2MuVQ3ESD2AgGgpFL",
@@ -462,10 +453,19 @@ Returns are from the signal price, before our lag and fees. Try /filters 6 for t
      "passes": false,
      "reason": "liquidity $24402 < min $30000",
      "entryUsd": 0.00039933738334602353
+    },
+    {
+     "sig": "4hCJULScw3QXm8Pi8JURmmKs9rUjnEhBb2rMaFR7n5qfRxTyynPH2ETdL7dtNMeHPXtMjsYTm4LAMQRpmpV5qWm3",
+     "ts": 1796419864000,
+     "mint": "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend",
+     "symbol": "LENDR",
+     "passes": false,
+     "reason": "liquidity $23464 < min $30000",
+     "entryUsd": 0.00037022089875541204
     }
    ],
    "note": "passed vetting 2026-12-02",
-   "lastSig": "2K27TuhMb5eP7FUi4ekiRuXQx9NqzKrNFUxn76xpA7g6E8HBs9SVgmCrTVrjnM9h7yJ6CYLqUVXoT53fs9Wmq8fB"
+   "lastSig": "4hCJULScw3QXm8Pi8JURmmKs9rUjnEhBb2rMaFR7n5qfRxTyynPH2ETdL7dtNMeHPXtMjsYTm4LAMQRpmpV5qWm3"
   },
   "9PZiDxkZeDzv1EzadgCwdZEK3vUeHyfzz81Udw9zBSTs": {
    "addedAt": 1796301197753,
@@ -486,7 +486,7 @@ Returns are from the signal price, before our lag and fees. Try /filters 6 for t
    "lastSig": "3MPBxrjWwvnJEii6SxsEuudB4kiaAUkS4hyRSVKeNVasRuCN3Gm7z1ZqmHbzPwGFCx6x6KsNjnx4doMhmZ63mH3y"
   }
  },
- "lastPollAt": 1796419003767
+ "lastPollAt": 1796419904924
 }
 
 ===== COPY LAG (last 24h) =====
@@ -498,7 +498,7 @@ our entry vs theirs:     median -   worst -
 last 5:
 
 ===== DISCOVERY STATE =====
-…picious (audit.isSus) ×1)"],"wins":1,"swaps":94,"winRate":40,"totalPnlSol":-0.3063411240000001,"medianHoldMin":423.8333333333333,"windowDays":2.865648148148148},"4snTDuosnfMuHi7y3FDrgYGEd3BN5wdWcdQbE7Mx8K85":{"ts":1796413697106,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×9, deployer has minted N times (max N) ×9, Jupiter has flagged this token as suspicious (audit.isSus) ×1)","negative realized PnL (-21.28 SOL) over the sampled window","copying them would have lost money: their trades averaged -13.9% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":263,"winRate":42.70833333333333,"totalPnlSol":-21.275172629799762,"medianHoldMin":71.85,"windowDays":29.760023148148147},"AMFxFhwG45qiZuzqMV1L21aG5aFumfMHeC2zFYYKJtPd":{"ts":1796413699585,"passed":false,"reasons":["only 0% of their recent tokens (0/18) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×10, liquidity N < min N ×7, top holders own N > max N ×1)","33% of trades held under 1 minute — not copyable"],"wins":1,"swaps":51,"winRate":0,"totalPnlSol":-1.8500023594591706,"medianHoldMin":150.40833333333333,"windowDays":3.285439814814815},"7q2JCBkcMsb5aeUEsCxaq9vePaYsHysFExueJnMgnzUu":{"ts":1796413704586,"passed":false,"reasons":["only 7% of their recent tokens (1/15) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×11, mint authority still enabled (dev can print more tokens) ×2, deployer has minted N times (max N) ×1)","negative realized PnL (-75.58 SOL) over the sampled window","copying them would have lost money: their trades averaged -7.4% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":157,"winRate":29.523809523809526,"totalPnlSol":-75.57524530491558,"medianHoldMin":1165.5333333333333,"windowDays":24.0540625},"FXJffKBjPFShKp7mDfQLbUGXnVTY6Cj5LydHaegwdPgC":{"ts":1796413707086,"passed":false,"reasons":["only 0% of their recent tokens (0/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×11, liquidity N < min N ×7, mint authority still enabled (dev can print more tokens) ×2)","median hold is 1.9m — this is a sniper/scalper. By the time your bot copies, the move is over."],"wins":1,"swaps":79,"winRate":45,"totalPnlSol":-0.8484921398287087,"medianHoldMin":1.9,"windowDays":1.1705555555555556},"BAV9mmpJGFcK5XjTkk1929z6BM43JJDpoLbhC1xnsAWp":{"ts":1796413709584,"passed":false,"reasons":["only 1 completed round trips — too few to judge (want 10+)"],"wins":1,"swaps":4,"winRate":100,"totalPnlSol":1.1381489899999986,"medianHoldMin":279.1333333333333,"windowDays":25.240972222222222},"9jAgJuCgyKB74euKY4ZEHDMM83dfPo8Pw2wiKoffNzT5":{"ts":1796413712087,"passed":false,"reasons":["only 0% of their recent tokens (0/10) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×6, liquidity N < min N ×3, mint authority still enabled (dev can print more tokens) ×1)"],"wins":1,"swaps":42,"winRate":87.5,"totalPnlSol":0.2089401872020924,"medianHoldMin":952.3416666666667,"windowDays":15.1578125},"NykuGBq6uvskMDDMw7KaJSYawqezQQLNAWXvwx413JN":{"ts":1796413714630,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":20,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":2.0225925925925927}},"scanCount":463,"lastScanAt":1796413659678,"budget":{"day":"2026-12-04","birdeyeCu":30,"heliusCredits":36297},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":603,"passed":27,"screened":231},"crawl":{"nominated":4387,"vetted":3172,"passed":148,"screened":281},"winners":{"nominated":4375,"vetted":530,"passed":27,"screened":154}},"stableSwept":true}
+…picious (audit.isSus) ×1)"],"wins":1,"swaps":94,"winRate":40,"totalPnlSol":-0.3063411240000001,"medianHoldMin":423.8333333333333,"windowDays":2.865648148148148},"4snTDuosnfMuHi7y3FDrgYGEd3BN5wdWcdQbE7Mx8K85":{"ts":1796413697106,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×9, deployer has minted N times (max N) ×9, Jupiter has flagged this token as suspicious (audit.isSus) ×1)","negative realized PnL (-21.28 SOL) over the sampled window","copying them would have lost money: their trades averaged -13.9% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":263,"winRate":42.70833333333333,"totalPnlSol":-21.275172629799762,"medianHoldMin":71.85,"windowDays":29.760023148148147},"AMFxFhwG45qiZuzqMV1L21aG5aFumfMHeC2zFYYKJtPd":{"ts":1796413699585,"passed":false,"reasons":["only 0% of their recent tokens (0/18) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×10, liquidity N < min N ×7, top holders own N > max N ×1)","33% of trades held under 1 minute — not copyable"],"wins":1,"swaps":51,"winRate":0,"totalPnlSol":-1.8500023594591706,"medianHoldMin":150.40833333333333,"windowDays":3.285439814814815},"7q2JCBkcMsb5aeUEsCxaq9vePaYsHysFExueJnMgnzUu":{"ts":1796413704586,"passed":false,"reasons":["only 7% of their recent tokens (1/15) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×11, mint authority still enabled (dev can print more tokens) ×2, deployer has minted N times (max N) ×1)","negative realized PnL (-75.58 SOL) over the sampled window","copying them would have lost money: their trades averaged -7.4% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":157,"winRate":29.523809523809526,"totalPnlSol":-75.57524530491558,"medianHoldMin":1165.5333333333333,"windowDays":24.0540625},"FXJffKBjPFShKp7mDfQLbUGXnVTY6Cj5LydHaegwdPgC":{"ts":1796413707086,"passed":false,"reasons":["only 0% of their recent tokens (0/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×11, liquidity N < min N ×7, mint authority still enabled (dev can print more tokens) ×2)","median hold is 1.9m — this is a sniper/scalper. By the time your bot copies, the move is over."],"wins":1,"swaps":79,"winRate":45,"totalPnlSol":-0.8484921398287087,"medianHoldMin":1.9,"windowDays":1.1705555555555556},"BAV9mmpJGFcK5XjTkk1929z6BM43JJDpoLbhC1xnsAWp":{"ts":1796413709584,"passed":false,"reasons":["only 1 completed round trips — too few to judge (want 10+)"],"wins":1,"swaps":4,"winRate":100,"totalPnlSol":1.1381489899999986,"medianHoldMin":279.1333333333333,"windowDays":25.240972222222222},"9jAgJuCgyKB74euKY4ZEHDMM83dfPo8Pw2wiKoffNzT5":{"ts":1796413712087,"passed":false,"reasons":["only 0% of their recent tokens (0/10) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×6, liquidity N < min N ×3, mint authority still enabled (dev can print more tokens) ×1)"],"wins":1,"swaps":42,"winRate":87.5,"totalPnlSol":0.2089401872020924,"medianHoldMin":952.3416666666667,"windowDays":15.1578125},"NykuGBq6uvskMDDMw7KaJSYawqezQQLNAWXvwx413JN":{"ts":1796413714630,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":20,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":2.0225925925925927}},"scanCount":463,"lastScanAt":1796413659678,"budget":{"day":"2026-12-04","birdeyeCu":30,"heliusCredits":36335},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":603,"passed":27,"screened":231},"crawl":{"nominated":4387,"vetted":3172,"passed":148,"screened":281},"winners":{"nominated":4375,"vetted":530,"passed":27,"screened":154}},"stableSwept":true}
 
 ===== LOG (last 200 lines) =====
 2026-12-02T15:48:33+00:00 Copytrader copytrader[727776]: [2026-12-02T15:48:33.407Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
