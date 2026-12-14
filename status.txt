@@ -1,11 +1,11 @@
 COPYTRADER STATUS
-generated: 2026-12-14T03:30:45.893Z
+generated: 2026-12-14T03:41:07.938Z
 
 ===== SERVICE =====
 state:        active
 running since Mon 2026-12-14 03:21:05 UTC
 restarts:     0
-warn/err in last 24h: 23
+warn/err in last 24h: 36
 
 ===== AT A GLANCE =====
 followed wallets: 0
@@ -367,18 +367,7 @@ By rule
 Returns are from the signal price, before our lag and fees. Try /filters 6 for the 6-hour view.
 
 ===== WATCHLIST =====
-…hNSep67CEqHkTWvQKHFdqHPZCx2kTxqQxt4NuW79",
-     "ts": 1797144559000,
-     "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
-     "symbol": "Snowball",
-     "passes": false,
-     "reason": "liquidity $17241 < min $30000",
-     "entryUsd": 0.000048848658161750066
-    },
-    {
-     "sig": "2NsX9SpKsWmVquEmEHWXDiwAMoNZ8MLsoGMoxLh86Zsrr91ULr19cd7fee5uVZYXSRZeB6aXVRwWChfKDtQ26x6t",
-     "ts": 1797144571000,
-     "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
+…EAicD9JVQWpWwAoLi4fSgWmZL2cpump",
      "symbol": "Snowball",
      "passes": false,
      "reason": "liquidity $17241 < min $30000",
@@ -464,18 +453,28 @@ Returns are from the signal price, before our lag and fees. Try /filters 6 for t
      "passes": false,
      "reason": "liquidity $4068 < min $30000",
      "entryUsd": 0.08650507485274125
+    },
+    {
+     "sig": "3SdkF52RMFi8NWGYVMiNfzU7CiHXXK28C5fW2ArJPwUzfPxLhj4WpfmHRztCKjEuXRfYvYUxTRs4m6wzx1aYN2jB",
+     "ts": 1797218636000,
+     "mint": "5PuQRfBYybRqpJzT83vCyKngAQJyNziaQ7oC4Swxq4N1",
+     "symbol": "OBSD",
+     "passes": false,
+     "reason": "liquidity $4086 < min $30000",
+     "entryUsd": 0.08746317880553968
     }
    ],
    "note": "passed vetting 2026-12-05",
-   "lastSig": "3Lf5WkKWzXCmLSQjMYsykZ4aY4rAx6TJNgnsgeoeXgZntKoq2TPqbNmiCe6WtTY3SUoAsxfEH2XSkTJmaK9jKunQ"
+   "lastSig": "3SdkF52RMFi8NWGYVMiNfzU7CiHXXK28C5fW2ArJPwUzfPxLhj4WpfmHRztCKjEuXRfYvYUxTRs4m6wzx1aYN2jB"
   },
   "Aiby4sc1MBAA4B3as8uWRP3YRhdedGUxYwkpgvJZp1Zw": {
    "addedAt": 1797218758185,
    "buys": [],
-   "note": "passed vetting 2026-12-14"
+   "note": "passed vetting 2026-12-14",
+   "lastSig": "zKDJ5BrNRhBfLK9W6dR1sJ4dMAJc63APDSipw8hVxJ5vzfR9aoFbzhnYSB8XisHozDbYyRSmEtcEXAbwPsL16Fu"
   }
  },
- "lastPollAt": 1797218528817
+ "lastPollAt": 1797219488753
 }
 
 ===== COPY LAG (last 24h) =====
@@ -487,96 +486,9 @@ our entry vs theirs:     median -   worst -
 last 5:
 
 ===== DISCOVERY STATE =====
-…t to copy, rejected on a 1-credit check instead of a 1000-credit vet"],"wins":1,"swaps":0,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":0},"CzYcMAxvt3ToZ2jakUouqBNVxHV8PaYZJcCvtN51erU8":{"ts":1797218895622,"passed":false,"reasons":["only 22% of their recent tokens (2/9) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×5, liquidity N < min N ×2)","median hold is 1.7m — this is a sniper/scalper. By the time your bot copies, the move is over."],"wins":1,"swaps":21,"winRate":0,"totalPnlSol":-0.7476282370000001,"medianHoldMin":1.7333333333333334,"windowDays":7.04037037037037},"B7rC5UF4EJAa841cJkB13PbKvBu1KQXC2WJsxtK2PZ3r":{"ts":1797218898079,"passed":false,"reasons":["only 20% of their recent tokens (4/20) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×10, deployer has minted N times (max N) ×4, top holders own N > max N ×1)","about 491 swaps a day (limit 300) — a bot or hyperactive scalper, too fast to copy and too expensive to watch","median hold is 2.5m — this is a sniper/scalper. By the time your bot copies, the move is over.","36% of trades held under 1 minute — not copyable"],"wins":1,"swaps":98,"winRate":76.92307692307693,"totalPnlSol":0.010008938000000016,"medianHoldMin":2.5166666666666666,"windowDays":0.19945601851851852},"5eMxGYZQUBanjK3cboKCKAmXYStcQh1Q6FMTxcUxFEV5":{"ts":1797218900577,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×11, liquidity N < min N ×7, mint authority still enabled (dev can print more tokens) ×1)","median hold is 28s — this is a sniper/scalper. By the time your bot copies, the move is over.","73% of trades held under 1 minute — not copyable","negative realized PnL (-6.18 SOL) over the sampled window","copying them would have lost money: their trades averaged -9.3% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":75,"winRate":32.432432432432435,"totalPnlSol":-6.178492572622669,"medianHoldMin":0.4666666666666667,"windowDays":25.33525462962963},"3R8f9pPmHfpSMrehxNsorDqLmdY9d2i1DoPEGeeFVi1P":{"ts":1797218907503,"passed":false,"reasons":["only 15% of their recent tokens (3/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×12, liquidity N < min N ×5)"],"wins":1,"swaps":568,"winRate":57.14285714285714,"totalPnlSol":6.493432891326723,"medianHoldMin":242.98333333333332,"windowDays":9.454351851851852},"J6rtu2hEb1cBbbPDSqCSMYC98rF3xJs6ZptY1t38WoPy":{"ts":1797218909979,"passed":false,"reasons":["only 13% of their recent tokens (1/8) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×6, deployer has minted N times (max N) ×1)"],"wins":1,"swaps":32,"winRate":27.27272727272727,"totalPnlSol":-2.397918061551116,"medianHoldMin":21.966666666666665,"windowDays":1.1596180555555555},"D9SqpAj5xpzR1ooVmKbTHTVQQH7enN5RPjNXoYMokLTo":{"ts":1797218912481,"passed":false,"reasons":["only 8% of their recent tokens (1/12) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×5, deployer has minted N times (max N) ×4, mint authority still enabled (dev can print more tokens) ×1)"],"wins":1,"swaps":44,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":3.054074074074074}},"scanCount":499,"lastScanAt":1797219008356,"budget":{"day":"2026-12-14","birdeyeCu":30,"heliusCredits":15669},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":626,"passed":27,"screened":249},"crawl":{"nominated":4417,"vetted":3238,"passed":150,"screened":292},"winners":{"nominated":4375,"vetted":544,"passed":27,"screened":160}},"stableSwept":true,"dormantDropped":2,"birdeyeMonth":{"month":"2026-12","cu":30},"birdeyePausedUntil":1798761600000,"trialStats":{"started":1,"promoted":0,"rejected":{}}}
+…797219344170,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×12, liquidity N < min N ×6, mint authority still enabled (dev can print more tokens) ×1)","median hold is 5.3m — this is a sniper/scalper. By the time your bot copies, the move is over.","negative realized PnL (-0.20 SOL) over the sampled window","copying them would have lost money: their trades averaged +2.0% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":717,"winRate":65.38461538461539,"totalPnlSol":-0.19994618354821364,"medianHoldMin":5.283333333333333,"windowDays":7.125798611111111},"E8DX7eJnLHzQNFfwDpHCxJRyesHDv67nbAUbqPqB6c85":{"ts":1797219382821,"passed":false,"reasons":["only 11% of their recent tokens (2/19) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×8, deployer has minted N times (max N) ×5, mint authority still enabled (dev can print more tokens) ×4)","only 9 completed round trips — too few to judge (want 10+)","negative realized PnL (-0.30 SOL) over the sampled window"],"wins":1,"swaps":111,"winRate":11.11111111111111,"totalPnlSol":-0.30287132875529343,"medianHoldMin":31.75,"windowDays":11.119027777777777},"FYiiZnZBXPgVYcjt1BpxdNLLBghM5N56DskLWNuoXMsz":{"ts":1797219385306,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: liquidity N < min N ×9, deployer has minted N times (max N) ×6, mint authority still enabled (dev can print more tokens) ×1)","median hold is 6.3m — this is a sniper/scalper. By the time your bot copies, the move is over."],"wins":1,"swaps":55,"winRate":68.42105263157895,"totalPnlSol":0.3921523002747585,"medianHoldMin":6.333333333333333,"windowDays":15.416458333333333},"CDepVGc1dNgnK8fj7h73P6voDApgfj3KYVzPVPyx2n99":{"ts":1797219506321,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×13, liquidity N < min N ×5, mint authority still enabled (dev can print more tokens) ×1)","negative realized PnL (-10.12 SOL) over the sampled window","copying them would have lost money: their trades averaged -17.6% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":200,"winRate":25.97402597402597,"totalPnlSol":-10.116616757996143,"medianHoldMin":309.76666666666665,"windowDays":29.95824074074074},"A8jSBC9eHzQERiUUz3Jrn5FSjp3zdFxgcj47GSeMvBHD":{"ts":1797219627762,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":4,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":0.4694097222222222},"EetnD6kRBepn64sQNydsJ8rXfzv7ZDFeU3ZmwuviBNRn":{"ts":1797219631134,"passed":false,"reasons":["only 22% of their recent tokens (4/18) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×9, liquidity N < min N ×5)","copying them would have lost money: their trades averaged +2.3% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":87,"winRate":60.60606060606061,"totalPnlSol":0.14741122545876972,"medianHoldMin":1195.15,"windowDays":11.601585648148149}},"scanCount":507,"lastScanAt":1797219608359,"budget":{"day":"2026-12-14","birdeyeCu":30,"heliusCredits":33389},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":626,"passed":27,"screened":249},"crawl":{"nominated":4431,"vetted":3252,"passed":150,"screened":292},"winners":{"nominated":4375,"vetted":544,"passed":27,"screened":160}},"stableSwept":true,"dormantDropped":2,"birdeyeMonth":{"month":"2026-12","cu":30},"birdeyePausedUntil":1798761600000,"trialStats":{"started":1,"promoted":0,"rejected":{}}}
 
 ===== LOG (last 200 lines) =====
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.255Z] [INFO] Watching 2 wallet(s): 9XPpXKFSihLEtNX4c2DHTSKnj91wBargtQV5nQzXEEM2, MRiYA4oN3158fCV8evhuCofrDzbHyYvYnGZUDJvoCsa
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.256Z] [INFO] Mode: DRY RUN (no real swaps will be sent)
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.564Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.566Z] [INFO] X check: off (XAI_API_KEY not set).
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.567Z] [INFO] Outcome follow-up running hourly (6h and 24h horizons).
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.567Z] [INFO] Auto-tune is off. Recommendations still appear on the dashboard for one-click apply.
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.781Z] [INFO] Wallet hunt on: every 1 min while no wallets, slowing as it finds some (cap 12, auto-follow).
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.784Z] [INFO] Exit monitor started: SL 50%, TP 20% (sell 50%), trailing 35% (arms at +15%), max hold 48h, every 20s
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.792Z] [INFO] Dead-man's switch pinging every 5 min.
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:33.814Z] [WARN] Telegram poll error: fetch failed
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]:     at node:internal/deps/undici/undici:15456:13
-2026-12-13T06:10:33+00:00 Copytrader copytrader[1121397]:     at processTicksAndRejections (node:internal/process/task_queues:103:5)
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.826Z] [INFO] Failover self-test:
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.827Z] [INFO]   OK   RPC: Helius               60ms  0.0000 SOL
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.827Z] [INFO]   OK   RPC: public-mainnet      132ms  0.0000 SOL
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.829Z] [INFO]   OK   Price: Jupiter            18ms  SOL $58.12
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.829Z] [INFO]   OK   Price: DexScreener        57ms  SOL $57.94
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.829Z] [INFO]   OK   Swap: Jupiter            213ms  0.01 SOL -> 0.58 USDC (quote only: wallet empty)
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.829Z] [INFO]   OK   Swap: Raydium            488ms  0.01 SOL -> 0.58 USDC
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.829Z] [INFO]   OK   WS: Helius                59ms  connected
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.832Z] [INFO] Auto-backup every 6h, keeping 20.
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.834Z] [INFO] Equity tracking is live-only — skipped in dry run (there's no real balance to track).
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.838Z] [INFO] Heartbeat every 12h.
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.855Z] [INFO] Dashboard running at http://localhost:3939 (bound to 127.0.0.1)
-2026-12-13T06:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:34.889Z] [INFO] Helius WebSocket connected. Subscribing to target wallets...
-2026-12-13T06:10:35+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:10:35.103Z] [INFO] All 2 wallet subscription(s) confirmed by Helius.
-2026-12-13T06:11:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:11:34.326Z] [INFO] Wallet hunt pace: 2 active wallet(s) -> scanning every 2 h.
-2026-12-13T06:12:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:12:34.995Z] [INFO] Pruned 2 old backup(s), keeping the newest 20.
-2026-12-13T06:13:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:13:34.836Z] [INFO] Loaded 217 tracked wallet position(s).
-2026-12-13T06:22:14+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:22:14.732Z] [WARN] WebSocket (Helius) closed. Reconnecting in 1000ms...
-2026-12-13T06:22:15+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:22:15.760Z] [INFO] Helius WebSocket connected. Subscribing to target wallets...
-2026-12-13T06:22:15+00:00 Copytrader copytrader[1121397]: [2026-12-13T06:22:15.972Z] [INFO] All 2 wallet subscription(s) confirmed by Helius.
-2026-12-13T07:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T07:10:34.362Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T07:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T07:48:34.315Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 8 of 100 passed your filters and rose 10%+ (top: FINE +120%, BEAT +119%, PARK +69%); reading 8, 7d window.
-2026-12-13T07:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T07:48:34.925Z] [WARN] Wallet hunt: Birdeye refused (Birdeye top_traders failed (400): {"success":false,"message":"Compute units usage limit exceeded"}). Pausing Birdeye scans for 6h.
-2026-12-13T08:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T08:10:34.441Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T09:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T09:10:34.272Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T09:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T09:48:34.318Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-13T10:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T10:10:34.299Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T11:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T11:10:34.325Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T11:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T11:48:34.404Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-13T12:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T12:10:34.410Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T12:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T12:10:34.918Z] [INFO] Pruned 1 old backup(s), keeping the newest 20.
-2026-12-13T12:41:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T12:41:34.650Z] [INFO] Watchlist: dropped 1 wallet(s).
-2026-12-13T13:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T13:10:34.297Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T13:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T13:48:34.488Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-13T14:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T14:10:34.246Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T15:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T15:10:34.289Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T15:48:35+00:00 Copytrader copytrader[1121397]: [2026-12-13T15:48:35.152Z] [WARN] Wallet hunt: Birdeye refused (Birdeye tokenlist failed (400): {"success":false,"message":"Compute units usage limit exceeded"}). Pausing Birdeye scans for 6h.
-2026-12-13T16:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T16:10:34.334Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T17:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T17:10:34.332Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T17:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T17:48:34.608Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-13T18:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T18:10:34.353Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T18:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T18:10:34.938Z] [INFO] Pruned 1 old backup(s), keeping the newest 20.
-2026-12-13T19:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T19:10:34.377Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T19:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T19:48:34.655Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-13T20:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T20:10:34.325Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T20:41:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T20:41:34.863Z] [INFO] Watchlist: dropped 1 wallet(s).
-2026-12-13T21:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:10:34.375Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T21:43:49+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:43:49.842Z] [WARN] WebSocket (Helius) closed. Reconnecting in 1000ms...
-2026-12-13T21:43:50+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:43:50.862Z] [INFO] Helius WebSocket connected. Subscribing to target wallets...
-2026-12-13T21:43:51+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:43:51.073Z] [INFO] All 2 wallet subscription(s) confirmed by Helius.
-2026-12-13T21:44:02+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:44:02.731Z] [WARN] WebSocket (Helius) closed. Reconnecting in 1000ms...
-2026-12-13T21:44:03+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:44:03.761Z] [INFO] Helius WebSocket connected. Subscribing to target wallets...
-2026-12-13T21:44:03+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:44:03.971Z] [INFO] All 2 wallet subscription(s) confirmed by Helius.
-2026-12-13T21:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T21:48:34.707Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-13T22:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T22:10:34.354Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T23:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T23:10:34.398Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-13T23:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-13T23:48:34.800Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 7 of 100 passed your filters and rose 10%+ (top: ORDILINK +1416%, Punch +638%, Rizzmas +94%); reading 7, 7d window.
-2026-12-13T23:48:35+00:00 Copytrader copytrader[1121397]: [2026-12-13T23:48:35.464Z] [WARN] Wallet hunt: Birdeye refused (Birdeye top_traders failed (400): {"success":false,"message":"Compute units usage limit exceeded"}). Pausing Birdeye scans for 6h.
-2026-12-14T00:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T00:10:34.288Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-14T00:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T00:10:34.960Z] [INFO] Pruned 1 old backup(s), keeping the newest 20.
-2026-12-14T01:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T01:10:34.331Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-14T01:12:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T01:12:34.111Z] [WARN] Telegram poll error: The operation was aborted due to timeout
-2026-12-14T01:12:34+00:00 Copytrader copytrader[1121397]:     at node:internal/deps/undici/undici:15456:13
-2026-12-14T01:12:34+00:00 Copytrader copytrader[1121397]:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-2026-12-14T01:13:15+00:00 Copytrader copytrader[1121397]: [2026-12-14T01:13:15.113Z] [WARN] Telegram poll error: The operation was aborted due to timeout
-2026-12-14T01:13:15+00:00 Copytrader copytrader[1121397]:     at node:internal/deps/undici/undici:15456:13
-2026-12-14T01:13:15+00:00 Copytrader copytrader[1121397]:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-2026-12-14T01:13:56+00:00 Copytrader copytrader[1121397]: [2026-12-14T01:13:56.115Z] [WARN] Telegram poll error: The operation was aborted due to timeout
-2026-12-14T01:13:56+00:00 Copytrader copytrader[1121397]:     at node:internal/deps/undici/undici:15456:13
-2026-12-14T01:13:56+00:00 Copytrader copytrader[1121397]:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-2026-12-14T01:48:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T01:48:34.789Z] [INFO] Wallet hunt: no new candidates yet (tracking 0 wallets' wins).
-2026-12-14T02:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T02:10:34.330Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-14T03:10:34+00:00 Copytrader copytrader[1121397]: [2026-12-14T03:10:34.314Z] [INFO] Reconciliation: no live positions to check. Wallet holds 0.0000 SOL.
-2026-12-14T03:21:04+00:00 Copytrader copytrader[1121397]: [2026-12-14T03:21:04.888Z] [INFO] Received SIGTERM — flushing state and shutting down.
-2026-12-14T03:21:04+00:00 Copytrader systemd[1]: Stopping copytrader.service - Solana copy-trading bot...
 2026-12-14T03:21:05+00:00 Copytrader systemd[1]: copytrader.service: Deactivated successfully.
 2026-12-14T03:21:05+00:00 Copytrader systemd[1]: Stopped copytrader.service - Solana copy-trading bot.
 2026-12-14T03:21:05+00:00 Copytrader systemd[1]: copytrader.service: Consumed 2min 48.405s CPU time, 177.9M memory peak, 0B memory swap peak.
@@ -690,3 +602,90 @@ last 5:
 2026-12-14T03:30:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:30:13.958Z] [INFO] Crawl: OPCAT too busy to read holding times - skipped after one page.
 2026-12-14T03:30:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:30:15.394Z] [INFO] Crawl: BITCOINER - 0 patient buyer(s) (3 page(s)).
 2026-12-14T03:30:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:30:15.408Z] [INFO] Wallet hunt: no new candidates yet (tracking 29 wallets' wins).
+2026-12-14T03:31:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:08.410Z] [INFO] Wallet hunt: Jupiter toptraded 24h - 5 of 100 passed your filters and rose 10%+ (top: ORDILINK +1648%, Punch +783%, FLOAT +93%); reading 5 with the free sources (Birdeye resting).
+2026-12-14T03:31:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:09.829Z] [INFO] Crawl: ORDILINK - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:31:10+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:10.307Z] [INFO] Crawl: Punch too busy to read holding times - skipped after one page.
+2026-12-14T03:31:10+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:10.996Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:31:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:13.548Z] [INFO] Crawl: Rizzmas - 25 patient buyer(s) (3 page(s)).
+2026-12-14T03:31:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:13.894Z] [INFO] Crawl: TWO too busy to read holding times - skipped after one page.
+2026-12-14T03:31:24+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:24.851Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 2 (0 ruled out on one page, 2 full), 0 passed - 1402 Helius credits this scan.
+2026-12-14T03:31:24+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:24.852Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3240 passed (292 screened out, 4419 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T03:31:24+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:31:24.853Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed
+2026-12-14T03:32:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:08.429Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 13 of 100 passed your filters and rose 10%+ (top: ORDILINK +1648%, Punch +792%, VEIL +92%); reading 12 with the free sources (Birdeye resting).
+2026-12-14T03:32:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:09.964Z] [INFO] Crawl: ORDILINK - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:32:10+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:10.395Z] [INFO] Crawl: Punch too busy to read holding times - skipped after one page.
+2026-12-14T03:32:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:11.915Z] [INFO] Crawl: VEIL - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:32:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:13.766Z] [INFO] Crawl: Huss - 8 patient buyer(s) (3 page(s)).
+2026-12-14T03:32:14+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:14.163Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:32:14+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:14.725Z] [INFO] Crawl: TWO too busy to read holding times - skipped after one page.
+2026-12-14T03:32:14+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:32:14.737Z] [INFO] Wallet hunt: no new candidates yet (tracking 31 wallets' wins).
+2026-12-14T03:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:08.406Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 8 of 100 passed your filters and rose 10%+ (top: ORDILINK +1654%, Punch +855%, FLOAT +78%); reading 8 with the free sources (Birdeye resting).
+2026-12-14T03:34:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:09.938Z] [INFO] Crawl: ORDILINK - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:34:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:11.348Z] [INFO] Crawl: Punch - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:34:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:11.934Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:34:12+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:12.276Z] [INFO] Crawl: ZOGE too busy to read holding times - skipped after one page.
+2026-12-14T03:34:12+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:12.728Z] [INFO] Crawl: TWO too busy to read holding times - skipped after one page.
+2026-12-14T03:34:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:15.382Z] [INFO] Crawl: Rizzmas - 28 patient buyer(s) (3 page(s)).
+2026-12-14T03:34:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:15.835Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 1 (0 ruled out on one page, 1 full), 0 passed - 101 Helius credits this scan.
+2026-12-14T03:34:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:15.836Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3241 passed (292 screened out, 4420 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T03:34:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:34:15.836Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed
+2026-12-14T03:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:08.429Z] [INFO] Wallet hunt: Jupiter toptrending 6h - 7 of 100 passed your filters and rose 10%+ (top: FLOAT +89%, Punch +66%, Rizzmas +66%); reading 7 with the free sources (Birdeye resting).
+2026-12-14T03:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:08.980Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:35:10+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:10.622Z] [INFO] Crawl: Punch - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:35:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:13.315Z] [INFO] Crawl: Rizzmas - 28 patient buyer(s) (3 page(s)).
+2026-12-14T03:35:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:13.770Z] [INFO] Crawl: BEAT too busy to read holding times - skipped after one page.
+2026-12-14T03:35:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:15.062Z] [INFO] Crawl: BITCOINER - 2 patient buyer(s) (3 page(s)).
+2026-12-14T03:35:17+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:17.814Z] [INFO] Crawl: ACT - 9 patient buyer(s) (3 page(s)).
+2026-12-14T03:35:20+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:20.889Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:35:23+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:23.741Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:35:30+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:30.749Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:35:41+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:41.880Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:35:44+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:44.184Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 5 (2 ruled out on one page, 3 full), 0 passed - 2805 Helius credits this scan.
+2026-12-14T03:35:44+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:44.186Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3246 passed (292 screened out, 4425 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T03:35:44+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:35:44.186Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed
+2026-12-14T03:36:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:08.409Z] [INFO] Wallet hunt: Jupiter toptraded 24h - 5 of 100 passed your filters and rose 10%+ (top: ORDILINK +1649%, Punch +855%, FLOAT +76%); reading 5 with the free sources (Birdeye resting).
+2026-12-14T03:36:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:09.798Z] [INFO] Crawl: ORDILINK - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:36:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:11.489Z] [INFO] Crawl: Punch - 1 patient buyer(s) (3 page(s)).
+2026-12-14T03:36:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:11.870Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:36:12+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:12.414Z] [INFO] Crawl: TWO too busy to read holding times - skipped after one page.
+2026-12-14T03:36:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:15.180Z] [INFO] Crawl: Rizzmas - 28 patient buyer(s) (3 page(s)).
+2026-12-14T03:36:19+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:19.453Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:36:20+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:20.881Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:36:25+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:25.317Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 2 (1 ruled out on one page, 1 full), 0 passed - 1102 Helius credits this scan.
+2026-12-14T03:36:25+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:25.318Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3248 passed (292 screened out, 4427 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T03:36:25+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:36:25.319Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed
+2026-12-14T03:37:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:08.406Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 13 of 100 passed your filters and rose 10%+ (top: ORDILINK +1632%, Punch +830%, VEIL +97%); reading 12 with the free sources (Birdeye resting).
+2026-12-14T03:37:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:09.730Z] [INFO] Crawl: ORDILINK - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:37:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:11.326Z] [INFO] Crawl: Punch - 1 patient buyer(s) (3 page(s)).
+2026-12-14T03:37:12+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:12.748Z] [INFO] Crawl: VEIL - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:37:14+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:14.421Z] [INFO] Crawl: Huss - 8 patient buyer(s) (3 page(s)).
+2026-12-14T03:37:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:15.120Z] [INFO] Crawl: TWO too busy to read holding times - skipped after one page.
+2026-12-14T03:37:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:15.421Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:37:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:37:15.435Z] [INFO] Wallet hunt: no new candidates yet (tracking 39 wallets' wins).
+2026-12-14T03:38:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:11.250Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 8 of 100 passed your filters and rose 10%+ (top: ORDILINK +1620%, Punch +835%, TWO +68%); reading 8 with the free sources (Birdeye resting).
+2026-12-14T03:38:12+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:12.569Z] [INFO] Crawl: ORDILINK - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:38:14+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:14.178Z] [INFO] Crawl: Punch - 2 patient buyer(s) (3 page(s)).
+2026-12-14T03:38:14+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:14.597Z] [INFO] Crawl: TWO too busy to read holding times - skipped after one page.
+2026-12-14T03:38:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:15.153Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:38:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:15.715Z] [INFO] Crawl: ZOGE too busy to read holding times - skipped after one page.
+2026-12-14T03:38:18+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:18.304Z] [INFO] Crawl: Rizzmas - 28 patient buyer(s) (3 page(s)).
+2026-12-14T03:38:20+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:20.594Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:38:22+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:22.579Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:38:24+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:24.580Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:38:26+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:26.333Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 1 (0 ruled out on one page, 1 full), 0 passed - 901 Helius credits this scan.
+2026-12-14T03:38:26+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:26.334Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3249 passed (292 screened out, 4428 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T03:38:26+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:38:26.335Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed
+2026-12-14T03:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:08.435Z] [INFO] Wallet hunt: Jupiter toptrending 6h - 8 of 100 passed your filters and rose 10%+ (top: FLOAT +76%, Rizzmas +67%, Punch +56%); reading 8 with the free sources (Birdeye resting).
+2026-12-14T03:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:08.966Z] [INFO] Crawl: FLOAT too busy to read holding times - skipped after one page.
+2026-12-14T03:40:11+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:11.623Z] [INFO] Crawl: Rizzmas - 26 patient buyer(s) (3 page(s)).
+2026-12-14T03:40:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:13.087Z] [INFO] Crawl: Punch - 1 patient buyer(s) (3 page(s)).
+2026-12-14T03:40:13+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:13.567Z] [INFO] Crawl: BEAT too busy to read holding times - skipped after one page.
+2026-12-14T03:40:15+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:15.028Z] [INFO] Crawl: BITCOINER - 2 patient buyer(s) (3 page(s)).
+2026-12-14T03:40:16+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:16.707Z] [INFO] Crawl: JOB - 0 patient buyer(s) (3 page(s)).
+2026-12-14T03:40:21+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:21.878Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:40:26+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:26.506Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:40:27+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:27.814Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:40:29+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:29.814Z] [WARN] Helius wallet history: HTTP 429, retrying in 1000ms (attempt 1/3)
+2026-12-14T03:40:31+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:31.147Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 3 (0 ruled out on one page, 3 full), 0 passed - 1603 Helius credits this scan.
+2026-12-14T03:40:31+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:31.149Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3252 passed (292 screened out, 4431 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T03:40:31+00:00 Copytrader copytrader[1131837]: [2026-12-14T03:40:31.149Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed
