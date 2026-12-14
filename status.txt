@@ -1,5 +1,5 @@
 COPYTRADER STATUS
-generated: 2026-12-14T12:32:09.041Z
+generated: 2026-12-14T12:42:15.921Z
 
 ===== SERVICE =====
 state:        active
@@ -367,34 +367,7 @@ By rule
 Returns are from the signal price, before our lag and fees. Try /filters 6 for the 6-hour view.
 
 ===== WATCHLIST =====
-…    },
-    {
-     "sig": "3zZkHQCB4pNc44Fq8CyC2LEMGsyxgKCZpBZo7mu2asUdA1Vq54KYA6UTkRoEb7HNpt8pTZzaJoPJPCbVkDGsdDk1",
-     "ts": 1797248085000,
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "symbol": "Punch",
-     "passes": false,
-     "reason": "deployer has minted 7790 times (max 50)",
-     "entryUsd": 0.0017069899907212137
-    },
-    {
-     "sig": "2YMFQXsDaYLdyAedHCYkkxUUQCCPAMJvpNmEUCJbx3pZuWZpoqLjBppouMnGHKYHoTFBZ4xzTXzMqxqBUh2cAnXw",
-     "ts": 1797248834000,
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "symbol": "Punch",
-     "passes": false,
-     "reason": "deployer has minted 7790 times (max 50)",
-     "entryUsd": 0.0017429691261348058
-    },
-    {
-     "sig": "Eyf6244b4eeDb2s5ir5ikLS9syTk3rBMQqQCnnyADX28L5ahs6iw8r3Tds5VBzKegBhpQfVJZjYaRdArJbXKVG2",
-     "ts": 1797248843000,
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "symbol": "Punch",
-     "passes": false,
-     "reason": "deployer has minted 7790 times (max 50)",
-     "entryUsd": 0.0017429691261348058
-    },
+…   },
     {
      "sig": "25zP64WAwa4wt77M7U63453BYLcBpKiKn6SMnj4H2pU5AjGsUrypd2trwX1n8uRiyYttSYENkYbMsGYHY8qvqBVq",
      "ts": 1797248861000,
@@ -466,13 +439,40 @@ Returns are from the signal price, before our lag and fees. Try /filters 6 for t
      "passes": false,
      "reason": "deployer has minted 7790 times (max 50)",
      "entryUsd": 0.0017140453332079866
+    },
+    {
+     "sig": "5u7LjGrnxkbWdSxSVjsi3SBZgPZntF9VqYSrWRx5cCX3M8pA9Ls6X61k7BMfCvaB22GQL4Lmx6EUnH5jjXJUGtHT",
+     "ts": 1797251025000,
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "symbol": "Punch",
+     "passes": false,
+     "reason": "deployer has minted 7790 times (max 50)",
+     "entryUsd": 0.0016782211793490561
+    },
+    {
+     "sig": "5QpuFrDeffYiBvRoYN8cP5SBbu8d8sz9V4FWyxAgME2HKucB5kiVdVpk9YCRtn11NFZCNC5Hremwb9bLDjeF99r8",
+     "ts": 1797251042000,
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "symbol": "Punch",
+     "passes": false,
+     "reason": "deployer has minted 7790 times (max 50)",
+     "entryUsd": 0.0016782211793490561
+    },
+    {
+     "sig": "27Qh6jom4rkFs9FwDMX88YWRJ1Umt4MjmrtAcpBc6jdehwQBx6GBz2FGdhvcYJnSmYWEFL4iibzzUYvzsT12Ns1g",
+     "ts": 1797251504000,
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "symbol": "Punch",
+     "passes": false,
+     "reason": "deployer has minted 7790 times (max 50)",
+     "entryUsd": 0.0016782211793490561
     }
    ],
    "note": "passed vetting 2026-12-14",
-   "lastSig": "2vN9pUxB5RbRsVAi9f47VLWBX4TfNJMiArm1RwukKYrjVDvqHU1jsoHCdJ1mv953VE1UBsowbZVoUgAeT61oADDP"
+   "lastSig": "27Qh6jom4rkFs9FwDMX88YWRJ1Umt4MjmrtAcpBc6jdehwQBx6GBz2FGdhvcYJnSmYWEFL4iibzzUYvzsT12Ns1g"
   }
  },
- "lastPollAt": 1797250989391
+ "lastPollAt": 1797251889225
 }
 
 ===== COPY LAG (last 24h) =====
@@ -484,41 +484,9 @@ our entry vs theirs:     median -   worst -
 last 5:
 
 ===== DISCOVERY STATE =====
-…VzPVPyx2n99":{"ts":1797219506321,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×13, liquidity N < min N ×5, mint authority still enabled (dev can print more tokens) ×1)","negative realized PnL (-10.12 SOL) over the sampled window","copying them would have lost money: their trades averaged -17.6% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":200,"winRate":25.97402597402597,"totalPnlSol":-10.116616757996143,"medianHoldMin":309.76666666666665,"windowDays":29.95824074074074},"A8jSBC9eHzQERiUUz3Jrn5FSjp3zdFxgcj47GSeMvBHD":{"ts":1797219627762,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":4,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":0.4694097222222222},"EetnD6kRBepn64sQNydsJ8rXfzv7ZDFeU3ZmwuviBNRn":{"ts":1797219631134,"passed":false,"reasons":["only 22% of their recent tokens (4/18) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×9, liquidity N < min N ×5)","copying them would have lost money: their trades averaged +2.3% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":87,"winRate":60.60606060606061,"totalPnlSol":0.14741122545876972,"medianHoldMin":1195.15,"windowDays":11.601585648148149},"AKEMfKnBmJoBcSC8uGyJNgZSpNFNdULnAnYsafed5tJJ":{"ts":1797219675021,"passed":false,"reasons":["only 22% of their recent tokens (2/9) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×4, top holders own N > max N ×2, liquidity N < min N ×1)"],"wins":1,"swaps":74,"winRate":30.434782608695656,"totalPnlSol":-1.9468558003218401,"medianHoldMin":44.55833333333333,"windowDays":0.4174537037037037},"98S8uXAZKk897HsJVVh4jZJAgwvYazRpDaWYmkJKim32":{"ts":1797219795220,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":2,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":10.96011574074074},"Do1ryCzcsS5wuTY1QxqSdeTonwYGGExAK1gTkEPW8gSr":{"ts":1797219856793,"passed":false,"reasons":["only 6 completed round trips — too few to judge (want 10+)","negative realized PnL (-0.11 SOL) over the sampled window"],"wins":1,"swaps":23,"winRate":16.666666666666664,"totalPnlSol":-0.10816287399999996,"medianHoldMin":58.416666666666664,"windowDays":29.958460648148147},"5sbaaATZBTUMey8oq2KVuGQn85fqsng7RADFP853Fc3B":{"ts":1797219857603,"passed":false,"reasons":["only 22% of their recent tokens (2/9) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×4, mint authority still enabled (dev can print more tokens) ×2, liquidity N < min N ×1)"],"wins":1,"swaps":44,"winRate":64.28571428571429,"totalPnlSol":2.7599929887447123,"medianHoldMin":326.80833333333334,"windowDays":1.9083449074074075},"zHcCEb6PnBoCAit3jfC4g7iNywSQ458hMqvacZ2uD9Y":{"ts":1797219859099,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":11,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":6.937835648148148}},"scanCount":977,"lastScanAt":1797251528793,"budget":{"day":"2026-12-14","birdeyeCu":30,"heliusCredits":40064},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":626,"passed":27,"screened":249},"crawl":{"nominated":4438,"vetted":3257,"passed":150,"screened":292},"winners":{"nominated":4375,"vetted":544,"passed":27,"screened":160}},"stableSwept":true,"dormantDropped":2,"birdeyeMonth":{"month":"2026-12","cu":30},"birdeyePausedUntil":1798761600000,"trialStats":{"started":1,"promoted":0,"rejected":{"quiet during trial":1}}}
+…VzPVPyx2n99":{"ts":1797219506321,"passed":false,"reasons":["only 5% of their recent tokens (1/20) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×13, liquidity N < min N ×5, mint authority still enabled (dev can print more tokens) ×1)","negative realized PnL (-10.12 SOL) over the sampled window","copying them would have lost money: their trades averaged -17.6% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":200,"winRate":25.97402597402597,"totalPnlSol":-10.116616757996143,"medianHoldMin":309.76666666666665,"windowDays":29.95824074074074},"A8jSBC9eHzQERiUUz3Jrn5FSjp3zdFxgcj47GSeMvBHD":{"ts":1797219627762,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":4,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":0.4694097222222222},"EetnD6kRBepn64sQNydsJ8rXfzv7ZDFeU3ZmwuviBNRn":{"ts":1797219631134,"passed":false,"reasons":["only 22% of their recent tokens (4/18) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×9, liquidity N < min N ×5)","copying them would have lost money: their trades averaged +2.3% (best trade left out), and each copy costs us about 10.0% in fees, slippage and delay"],"wins":1,"swaps":87,"winRate":60.60606060606061,"totalPnlSol":0.14741122545876972,"medianHoldMin":1195.15,"windowDays":11.601585648148149},"AKEMfKnBmJoBcSC8uGyJNgZSpNFNdULnAnYsafed5tJJ":{"ts":1797219675021,"passed":false,"reasons":["only 22% of their recent tokens (2/9) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×4, top holders own N > max N ×2, liquidity N < min N ×1)"],"wins":1,"swaps":74,"winRate":30.434782608695656,"totalPnlSol":-1.9468558003218401,"medianHoldMin":44.55833333333333,"windowDays":0.4174537037037037},"98S8uXAZKk897HsJVVh4jZJAgwvYazRpDaWYmkJKim32":{"ts":1797219795220,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":2,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":10.96011574074074},"Do1ryCzcsS5wuTY1QxqSdeTonwYGGExAK1gTkEPW8gSr":{"ts":1797219856793,"passed":false,"reasons":["only 6 completed round trips — too few to judge (want 10+)","negative realized PnL (-0.11 SOL) over the sampled window"],"wins":1,"swaps":23,"winRate":16.666666666666664,"totalPnlSol":-0.10816287399999996,"medianHoldMin":58.416666666666664,"windowDays":29.958460648148147},"5sbaaATZBTUMey8oq2KVuGQn85fqsng7RADFP853Fc3B":{"ts":1797219857603,"passed":false,"reasons":["only 22% of their recent tokens (2/9) would pass your filters — you'd block nearly every buy they make (mostly: deployer has minted N times (max N) ×4, mint authority still enabled (dev can print more tokens) ×2, liquidity N < min N ×1)"],"wins":1,"swaps":44,"winRate":64.28571428571429,"totalPnlSol":2.7599929887447123,"medianHoldMin":326.80833333333334,"windowDays":1.9083449074074075},"zHcCEb6PnBoCAit3jfC4g7iNywSQ458hMqvacZ2uD9Y":{"ts":1797219859099,"passed":false,"reasons":["only 0 completed round trips — too few to judge (want 10+)","negative realized PnL (0.00 SOL) over the sampled window"],"wins":1,"swaps":11,"winRate":0,"totalPnlSol":0,"medianHoldMin":0,"windowDays":6.937835648148148}},"scanCount":985,"lastScanAt":1797252128798,"budget":{"day":"2026-12-14","birdeyeCu":30,"heliusCredits":40070},"policy":5,"sourceStats":{"birdeye":{"nominated":6276,"vetted":626,"passed":27,"screened":249},"crawl":{"nominated":4438,"vetted":3257,"passed":150,"screened":292},"winners":{"nominated":4375,"vetted":544,"passed":27,"screened":160}},"stableSwept":true,"dormantDropped":2,"birdeyeMonth":{"month":"2026-12","cu":30},"birdeyePausedUntil":1798761600000,"trialStats":{"started":1,"promoted":0,"rejected":{"quiet during trial":1}}}
 
 ===== LOG (last 200 lines) =====
-2026-12-14T11:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:34:08.850Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:34:08.850Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:34:08.850Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:35:08.823Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 14 of 100 passed your filters and rose 10%+ (top: WEIGHTS +18058%, ORDILINK +1369%, IQ +160%); reading 12 with the free sources (Birdeye resting).
-2026-12-14T11:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:35:08.860Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:35:08.861Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:35:08.861Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:36:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:36:08.804Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 10 of 100 passed your filters and rose 10%+ (top: WEIGHTS +17682%, ORDILINK +1440%, Punch +107%); reading 10 with the free sources (Birdeye resting).
-2026-12-14T11:36:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:36:08.834Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:36:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:36:08.835Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:36:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:36:08.835Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:38:09.068Z] [INFO] Wallet hunt: Jupiter toptrending 6h - 9 of 100 passed your filters and rose 10%+ (top: WEIGHTS +80%, ORDILINK +22%, PINO +15%); reading 9 with the free sources (Birdeye resting).
-2026-12-14T11:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:38:09.101Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:38:09.101Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:38:09.101Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:40:08.846Z] [INFO] Wallet hunt: Jupiter toptraded 24h - 8 of 100 passed your filters and rose 10%+ (top: WEIGHTS +18114%, ORDILINK +1424%, Punch +92%); reading 8 with the free sources (Birdeye resting).
-2026-12-14T11:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:40:08.879Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:40:08.880Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:40:08.880Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:41:08.805Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 14 of 100 passed your filters and rose 10%+ (top: WEIGHTS +17672%, ORDILINK +1460%, IQ +160%); reading 12 with the free sources (Birdeye resting).
-2026-12-14T11:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:41:08.831Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:41:08.832Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:41:08.832Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:42:08.809Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 10 of 100 passed your filters and rose 10%+ (top: WEIGHTS +18585%, ORDILINK +1471%, TWO +120%); reading 10 with the free sources (Birdeye resting).
-2026-12-14T11:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:42:08.835Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:42:08.836Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:42:08.836Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:43:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:43:08.819Z] [INFO] Wallet hunt: Jupiter toptrending 6h - 9 of 100 passed your filters and rose 10%+ (top: WEIGHTS +149%, TWO +39%, ORDILINK +19%); reading 9 with the free sources (Birdeye resting).
-2026-12-14T11:43:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:43:08.852Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
-2026-12-14T11:43:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:43:08.852Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
-2026-12-14T11:43:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:43:08.852Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
-2026-12-14T11:44:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:44:08.825Z] [INFO] Wallet hunt: Jupiter toptraded 24h - 8 of 100 passed your filters and rose 10%+ (top: WEIGHTS +16943%, ORDILINK +1431%, TWO +120%); reading 8 with the free sources (Birdeye resting).
 2026-12-14T11:44:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:44:08.857Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
 2026-12-14T11:44:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:44:08.858Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
 2026-12-14T11:44:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T11:44:08.858Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
@@ -687,3 +655,35 @@ last 5:
 2026-12-14T12:32:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:32:08.977Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
 2026-12-14T12:32:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:32:08.977Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
 2026-12-14T12:32:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:32:08.977Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:33:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:33:08.836Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 10 of 100 passed your filters and rose 10%+ (top: WEIGHTS +20863%, ORDILINK +1127%, TWO +117%); reading 10 with the free sources (Birdeye resting).
+2026-12-14T12:33:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:33:08.863Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:33:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:33:08.863Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:33:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:33:08.863Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:34:08.843Z] [INFO] Wallet hunt: Jupiter toptrending 6h - 7 of 100 passed your filters and rose 10%+ (top: WEIGHTS +49%, ORDILINK +46%, TWO +39%); reading 7 with the free sources (Birdeye resting).
+2026-12-14T12:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:34:08.875Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:34:08.876Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:34:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:34:08.876Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:35:08.874Z] [INFO] Wallet hunt: Jupiter toptraded 24h - 8 of 100 passed your filters and rose 10%+ (top: WEIGHTS +21019%, ORDILINK +1085%, TWO +104%); reading 8 with the free sources (Birdeye resting).
+2026-12-14T12:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:35:08.941Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:35:08.941Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:35:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:35:08.942Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:37:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:37:08.844Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 13 of 100 passed your filters and rose 10%+ (top: WEIGHTS +20318%, Inscribe +5798%, ORDILINK +1057%); reading 12 with the free sources (Birdeye resting).
+2026-12-14T12:37:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:37:08.875Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:37:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:37:08.876Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:37:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:37:08.876Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:38:09.466Z] [INFO] Wallet hunt: Jupiter toporganicscore 24h - 10 of 100 passed your filters and rose 10%+ (top: WEIGHTS +20365%, ORDILINK +1041%, TWO +108%); reading 10 with the free sources (Birdeye resting).
+2026-12-14T12:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:38:09.493Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:38:09.493Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:38:09+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:38:09.493Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:40:08.878Z] [INFO] Wallet hunt: Jupiter toptrending 6h - 7 of 100 passed your filters and rose 10%+ (top: Inscribe +5706%, ORDILINK +41%, TWO +37%); reading 7 with the free sources (Birdeye resting).
+2026-12-14T12:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:40:08.913Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:40:08.913Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:40:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:40:08.913Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:41:08.849Z] [INFO] Wallet hunt: Jupiter toptraded 24h - 9 of 100 passed your filters and rose 10%+ (top: WEIGHTS +21031%, Inscribe +5961%, ORDILINK +993%); reading 9 with the free sources (Birdeye resting).
+2026-12-14T12:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:41:08.880Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:41:08.881Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:41:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:41:08.881Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
+2026-12-14T12:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:42:08.855Z] [INFO] Wallet hunt: Jupiter toptrending 24h - 15 of 100 passed your filters and rose 10%+ (top: WEIGHTS +20889%, Inscribe +5625%, ORDILINK +968%); reading 12 with the free sources (Birdeye resting).
+2026-12-14T12:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:42:08.888Z] [INFO] Wallet hunt: screened out 0 hyperactive wallet(s) cheaply, vetted 0 (0 ruled out on one page, 0 full), 0 passed - 0 Helius credits this scan.
+2026-12-14T12:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:42:08.889Z] [INFO] Source scoreboard - birdeye: 27/626 passed (249 screened out, 6276 nominated) | crawl: 150/3257 passed (292 screened out, 4438 nominated) | winners: 27/544 passed (160 screened out, 4375 nominated)
+2026-12-14T12:42:08+00:00 Copytrader copytrader[1131837]: [2026-12-14T12:42:08.889Z] [INFO] Trial scoreboard - 1 put on trial, 0 promoted to followed; dropped: quiet during trial 1
